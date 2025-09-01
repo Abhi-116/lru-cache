@@ -1,0 +1,1 @@
+Engineered a high-performance in-memory LRU cache in Go to store and retrieve key-value pairs with fixed capacity. Achieved $O(1)$ time complexity for core operations using a hash map and doubly linked list. Added TTL support and containerized the application using Docker for scalable deployment.
